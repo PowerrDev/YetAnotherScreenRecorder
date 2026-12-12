@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
+
+# Local configuration (SDK path, secrets)
+local.properties
+keystore.properties
+*.env
+.env*
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+output-metadata.json
+release/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
