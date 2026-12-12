@@ -1,6 +1,7 @@
 # Android Screen Recorder
 
 A lightweight screen recorder for Android 10+ with a One UI (Samsung SESL) look.
+I built this because I am tired of downloading a screen recorder and it being **full of ads.**
 
 ## Features
 
