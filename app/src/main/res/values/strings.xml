@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Screen recorder</string>
+    <string name="dialog_title">Start recording with Screen recorder?</string>
+    <string name="dialog_message">Screen recorder will have access to the info on your screen or played from your phone while recording. This can include passwords, payment details, pictures, messages, and more.</string>
+    <string name="record_sound">Record sound</string>
+    <string name="sound_none">None</string>
+    <string name="sound_media">Media</string>
+    <string name="sound_media_mic">Media and mic</string>
+    <string name="show_touches">Show taps and touches</string>
+    <string name="cancel">Cancel</string>
+    <string name="start_recording">Start recording</string>
+    <string name="stop">Stop</string>
+    <string name="channel_name">Screen recording</string>
+    <string name="recording">Recording screen</string>
+    <string name="recording_text">Tap Stop to save to Gallery</string>
+    <string name="saved">Saved to Gallery</string>
+    <string name="save_failed">Recording failed</string>
+    <string name="mic_denied">Microphone permission denied – recording without sound</string>
+    <string name="touches_needs_adb">To enable, run once from a computer:\nadb shell pm grant %1$s android.permission.WRITE_SECURE_SETTINGS</string>
+</resources>
